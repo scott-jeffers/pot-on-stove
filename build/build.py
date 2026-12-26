@@ -292,7 +292,7 @@ VERDICT = [
 ]
 MATTERS = [
     ("For speed, hardly.", "The difference is about 10% by our estimate and could be zero."),
-    ("For safety, yes.", "Turning right creates a wide band of bare hot glass that neither pot can cover."),
+    ("For safety, somewhat.", "Turning right leaves much more bare hot glass, but the overall risk is low and nobody has shown that it causes more injuries. It matters most around small children."),
     ("For wear, probably a little.", "Left is the sensible choice, but nobody has measured the difference."),
 ]
 FLIP = "Turn right when the pan's flat base is wider than about 10 inches. Kenmore allows half an inch of overhang all round, so the 9 inch ring suits pans up to about 10 inches. Beyond that, the outer ring has something to heat."
