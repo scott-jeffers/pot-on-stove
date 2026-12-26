@@ -24,7 +24,7 @@ Setup: the front-left burner of a Kenmore Elite glass-top electric range. Turnin
 ### Does it really matter?
 
 - **For speed, hardly.** The difference is about 10% by our estimate and could be zero.
-- **For safety, yes.** Turning right creates a wide band of bare hot glass that neither pot can cover.
+- **For safety, somewhat.** Turning right leaves much more bare hot glass, but the overall risk is low and nobody has shown that it causes more injuries. It matters most around small children.
 - **For wear, probably a little.** Left is the sensible choice, but nobody has measured the difference.
 
 Turn right when the pan's flat base is wider than about 10 inches. Kenmore allows half an inch of overhang all round, so the 9 inch ring suits pans up to about 10 inches. Beyond that, the outer ring has something to heat.
@@ -74,6 +74,7 @@ Strong: several good sources agree, or it is simple geometry. Moderate: good rea
 
 - **[Strong] Bare glass over a lit ring can burn skin on the briefest touch.** The one-second burn threshold for glass and ceramic is about 80 °C (176 °F). Cooktop glass can pass 500 °C (930 °F). Sources: [17], [14], [13].
 - **[Strong] Turning right leaves far more bare hot glass: about 54 square inches instead of 4 with the big pot.** This is geometry from the ring and pot sizes. The exact figures could shift by several square inches, but the gap is too large for that to matter. Sources: [1].
+- **[Weak] Turning right leads to more injuries.** More hot glass should mean more chances to touch it, but we found no injury data that compares ring settings or pan sizes. The overall risk is low: about 15,700 US emergency room visits a year for touching a hot range or oven, or roughly 1 per 8,000 homes. Burns treated at home are not counted. Sources: [22], [23].
 - **[Strong] Small children really do get burned this way.** In one hospital study, hobs caused 27% of the contact burns that under-fives got from touching hot items at home (76 of 277). A second study also names hobs and oven doors as common causes. Neither compared ring settings. Sources: [18], [19].
 - **[Moderate] The small pot's handle sits over the outer ring, so turning right heats the air right under it.** The photo shows it. We have no source or measurement for how hot that grip gets. Sources: our own estimate or photo reading.
 - **[Strong] Leaving the stove unattended matters more than the knob direction.** Unattended cooking is the leading cause in national fire data: 37% of the larger cooking fires. Electric ranges also have 2.5 times the reported fire rate of gas. Sources: [21], [20].
@@ -134,3 +135,5 @@ Strong: several good sources agree, or it is simple geometry. Moderate: good rea
 19. Battle et al., Burns & Trauma (2016). Epidemiology of burns and scalds in children presenting to a regional burns unit. (Peer-reviewed hospital study) https://pmc.ncbi.nlm.nih.gov/articles/PMC4964307
 20. Ahrens, NFPA (2019). Home Cooking Fires. (National fire statistics) https://www.maine.gov/future/sites/maine.gov.dps.fmo/files/inline-files/nfpa_home_cooking_fires.pdf
 21. U.S. Fire Administration. Cooking Fires in Residential Buildings, 2017 to 2019. (National fire statistics) https://usfa.fema.gov/statistics/reports/fire-causes/cooking-fires-residential-buildings-v21i5.html
+22. UTMB Health (2022). Non-Fire Cooking Burns. (Summary of CPSC emergency room data, 2013 to 2017) https://www.utmb.edu/utmb/health-blog/2022/11/21/non-fire-cooking-burns
+23. U.S. Energy Information Administration. Residential Energy Consumption Survey 2020, table HC3.1. (National household survey) https://www.eia.gov/consumption/residential/data/2020/hc/pdf/HC%203.1.pdf

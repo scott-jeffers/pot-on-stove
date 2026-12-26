@@ -43,6 +43,10 @@ SOURCES = {
    "https://www.maine.gov/future/sites/maine.gov.dps.fmo/files/inline-files/nfpa_home_cooking_fires.pdf"),
  "usfa": ("U.S. Fire Administration", "Cooking Fires in Residential Buildings, 2017 to 2019", "National fire statistics",
    "https://usfa.fema.gov/statistics/reports/fire-causes/cooking-fires-residential-buildings-v21i5.html"),
+ "utmb": ("UTMB Health (2022)", "Non-Fire Cooking Burns", "Summary of CPSC emergency room data, 2013 to 2017",
+   "https://www.utmb.edu/utmb/health-blog/2022/11/21/non-fire-cooking-burns"),
+ "recs": ("U.S. Energy Information Administration", "Residential Energy Consumption Survey 2020, table HC3.1", "National household survey",
+   "https://www.eia.gov/consumption/residential/data/2020/hc/pdf/HC%203.1.pdf"),
 }
 
 # (grade, claim, why it earns that grade, sources). Grades: Strong, Moderate, Weak.
@@ -93,6 +97,9 @@ CLAIMS = {
   ("Strong", "Turning right leaves far more bare hot glass: about 54 square inches instead of 4 with the big pot.",
    "This is geometry from the ring and pot sizes. The exact figures could shift by several square inches, but the gap is too large for that to matter.",
    ["kenmore"]),
+  ("Weak", "Turning right leads to more injuries.",
+   "More hot glass should mean more chances to touch it, but we found no injury data that compares ring settings or pan sizes. The overall risk is low: about 15,700 US emergency room visits a year for touching a hot range or oven, or roughly 1 per 8,000 homes. Burns treated at home are not counted.",
+   ["utmb", "recs"]),
   ("Strong", "Small children really do get burned this way.",
    "In one hospital study, hobs caused 27% of the contact burns that under-fives got from touching hot items at home (76 of 277). A second study also names hobs and oven doors as common causes. Neither compared ring settings.",
    ["kemp", "battle"]),
